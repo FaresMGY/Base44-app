@@ -1,0 +1,21 @@
+{
+  "name": "Medicine",
+  "type": "object",
+  "properties": {
+    "drug_name": { "type": "string", "description": "Brand / product name (BrightCare: drug_name)", "minLength": 1 },
+    "active_ingredient": { "type": "string", "description": "Active chemical ingredient", "minLength": 1 },
+    "category": { "type": "string", "description": "Therapeutic classification (Antihistamines, Painkillers, Antibiotics, Cardiovascular, etc.)" },
+    "form": { "type": "string", "description": "Tablet, Capsule, Syrup, Injection, Cream, Drops, Nasal Spray..." },
+    "dose": { "type": "string", "description": "Strength / concentration, e.g. 10mg, 500mcg, 100IU/ml" },
+    "price_egp": { "type": "number", "description": "Retail price in Egyptian Pounds (EGP)" },
+    "manufacturer": { "type": "string", "description": "Pharmaceutical company" },
+    "requires_prescription": { "type": "boolean", "default": false }
+  },
+  "required": ["drug_name", "active_ingredient", "category"],
+  "rls": {
+    "read": true,
+    "create": { "user_condition": { "role": "admin" } },
+    "update": { "user_condition": { "role": "admin" } },
+    "delete": { "user_condition": { "role": "admin" } }
+  }
+}

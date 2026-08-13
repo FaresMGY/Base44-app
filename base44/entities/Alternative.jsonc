@@ -1,0 +1,19 @@
+{
+  "name": "Alternative",
+  "type": "object",
+  "properties": {
+    "trade_name": { "type": "string", "description": "Brand / trade name of the medicine (curated Egyptian popular medicines)", "minLength": 1 },
+    "active_ingredient": { "type": "string", "description": "Active chemical ingredient(s)" },
+    "category": { "type": "string", "description": "Therapeutic classification" },
+    "form": { "type": "string", "description": "Tablet, Syrup, Ampoule, etc." },
+    "alternative_1": { "type": "string", "description": "First curated alternative trade name" },
+    "alternative_2": { "type": "string", "description": "Second curated alternative trade name" }
+  },
+  "required": ["trade_name"],
+  "rls": {
+    "read": true,
+    "create": { "user_condition": { "role": "admin" } },
+    "update": { "user_condition": { "role": "admin" } },
+    "delete": { "user_condition": { "role": "admin" } }
+  }
+}

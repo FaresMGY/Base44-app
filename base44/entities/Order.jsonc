@@ -1,0 +1,20 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "order_id": { "type": "string", "description": "Generated order reference (ORD-XXXXXX)", "minLength": 1 },
+    "customer_name": { "type": "string", "description": "Customer display name at time of order" },
+    "customer_email": { "type": "string", "description": "Customer email at time of order" },
+    "items_text": { "type": "string", "description": "Formatted, human-readable list of ordered items and quantities" },
+    "total_egp": { "type": "number", "description": "Order total in EGP" },
+    "status": { "type": "string", "enum": ["new", "notified", "failed_email"], "default": "new", "description": "new = saved only; notified = email sent; failed_email = saved but email failed" },
+    "email_sent": { "type": "boolean", "default": false }
+  },
+  "required": ["order_id"],
+  "rls": {
+    "read": { "user_condition": { "role": "admin" } },
+    "create": { "user_condition": { "role": "admin" } },
+    "update": { "user_condition": { "role": "admin" } },
+    "delete": { "user_condition": { "role": "admin" } }
+  }
+}
