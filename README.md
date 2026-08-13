@@ -4,6 +4,11 @@ Use this repository to run and edit the app locally, then publish changes back t
 
 Any change pushed to the repo will also be reflected in the Base44 Builder.
 
+## 🌐 Live Demo
+
+Check out the live website here: [Base44 Live Application](https://base44.app)
+
+
 ## Prerequisites
 
 1. Clone the repository using the project's Git URL.
@@ -67,6 +72,15 @@ After pushing your changes to git, open the Base44 dashboard and publish the app
 ```bash
 base44 dashboard open
 ```
+## 👥 The Team
+
+| Profile | Name | Role |
+| :--- | :--- | :--- |
+| <img src="https://avatars.githubusercontent.com/u/315081732?v=4" width="40"> | **modytube220-create** |
+| <img src="https://avatars.githubusercontent.com/u/221119215?v=4" width="40"> | **Omarfadalla** |
+| <img src="https://avatars.githubusercontent.com/u/306210202?v=4" width="40"> | **Osama-Hatem** |
+| <img src="https://avatars.githubusercontent.com/u/197383928?v=4" width="40"> | **FaresMGY** |
+
 
 ## Docs & Support
 
